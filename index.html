@@ -930,6 +930,12 @@ const lessons = [
     desc: "O fluxo RAG explica por que as respostas são baseadas nos documentos, não em suposições.",
     detail: "Quando você envia um documento, o NotebookLM indexa o conteúdo internamente. Ao fazer uma pergunta, o sistema recupera os trechos mais relevantes e usa isso para construir a resposta. Esse processo é chamado de RAG — Retrieval-Augmented Generation — e é o que garante respostas ancoradas nas suas fontes.",
     analogia: null,
+    plans: [
+      { plano: "Gratuito",       nivel: "Acesso Padrão",   notebooks: "Até 100", fontes: "Até 50"  },
+      { plano: "Google AI Plus", nivel: "Acesso Ampliado", notebooks: "Até 200", fontes: "Até 100" },
+      { plano: "Google AI Pro",  nivel: "Acesso Superior", notebooks: "Até 500", fontes: "Até 300" },
+      { plano: "Google AI Ultra",nivel: "Acesso Máximo",   notebooks: "Até 500", fontes: "Até 600" }
+    ],
     pillars: [
       { num: "1", label: "Envio", desc: "Documento é adicionado ao notebook", color: "#06b6d4" },
       { num: "2", label: "Indexação", desc: "Conteúdo é organizado internamente pela IA", color: "#3b82f6" },
